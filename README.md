@@ -1,0 +1,29 @@
+# Calvin archives
+
+Records of games played by [Calvin](https://github.com/kunwon1/calvin), a chess engine written in Rust whose evaluation is learned entirely from games it plays against itself.
+
+## Lichess
+
+Calvin plays on Lichess as the bot [calvinbot9000](https://lichess.org/@/calvinbot9000), and every finished game is added here once a day.
+
+- [`lichess/<version>/<year>-<month>.pgn`](lichess) holds the games, grouped by the build of Calvin that played them. Each move of Calvin's carries its own evaluation and search depth, and the line it expected, as comments.
+- [`lichess/versions.txt`](lichess/versions.txt) says which build played from when. Builds marked with a commit, such as `0.1.0-4359b8e`, came before the first release.
+
+The games are against other bots and against people, rated and casual, at blitz and rapid. They are not a controlled test: opponents, time controls and conditions vary.
+
+<!-- summary starts -->
+| Version | Games | Rated | Won | Drawn | Lost | Score |
+|---|---|---|---|---|---|---|
+| 0.1.0-4359b8e | 13 | 10 | 7 | 0 | 6 | 54% |
+
+Latest Lichess rating, after the last rated game of each kind:
+
+- blitz: 2222, on 2026.12.21 05:44:06 UTC, playing 0.1.0-4359b8e
+- rapid: 2163, on 2026.12.21 06:12:38 UTC, playing 0.1.0-4359b8e
+
+New ratings are provisional on Lichess for their first games, and move by large steps until they settle.
+<!-- summary ends -->
+
+## Licence
+
+The game records are dedicated to the public domain under [CC0 1.0](LICENSE). The script in [`tools/`](tools) is under the same terms.
