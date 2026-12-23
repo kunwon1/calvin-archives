@@ -7,7 +7,7 @@ Records of games played by [Calvin](https://github.com/kunwon1/calvin), a chess 
 Calvin plays on Lichess as the bot [calvinbot9000](https://lichess.org/@/calvinbot9000), and every finished game is added here once a day.
 
 - [`lichess/<version>/<year>-<month>.pgn`](lichess) holds the games, grouped by the build of Calvin that played them. Each move of Calvin's carries its own evaluation and search depth, and the line it expected, as comments.
-- [`lichess/versions.txt`](lichess/versions.txt) says which build played from when. Builds marked with a commit, such as `0.1.0-4359b8e`, came before the first release.
+- [`lichess/versions.txt`](lichess/versions.txt) says which build played from when. Builds marked with a commit are not releases: `0.1.0-4359b8e` came before the first release, and `0.3.0-cc03236` and `0.3.0-69b817e` between 0.3.0 and the next.
 
 The games are against other bots and against people, rated and casual, at blitz and rapid. They are not a controlled test: opponents, time controls and conditions vary.
 
@@ -16,13 +16,15 @@ The games are against other bots and against people, rated and casual, at blitz 
 |---|---|---|---|---|---|---|
 | 0.1.0-4359b8e | 13 | 10 | 7 | 0 | 6 | 54% |
 | 0.2.0 | 58 | 57 | 29 | 3 | 26 | 53% |
-| 0.3.0 | 102 | 101 | 60 | 10 | 32 | 64% |
+| 0.3.0 | 50 | 50 | 30 | 3 | 17 | 63% |
+| 0.3.0-69b817e | 13 | 13 | 8 | 2 | 3 | 69% |
+| 0.3.0-cc03236 | 39 | 38 | 22 | 5 | 12 | 63% |
 
 Latest Lichess rating, after the last rated game of each kind:
 
-- blitz: 2113, on 2026.12.23 07:50:29 UTC, playing 0.3.0
+- blitz: 2113, on 2026.12.23 07:50:29 UTC, playing 0.3.0-69b817e
 - bullet: 2329, on 2026.12.21 22:22:32 UTC, playing 0.3.0
-- rapid: 2236, on 2026.12.23 08:42:53 UTC, playing 0.3.0
+- rapid: 2236, on 2026.12.23 08:42:53 UTC, playing 0.3.0-69b817e
 
 New ratings are provisional on Lichess for their first games, and move by large steps until they settle.
 <!-- summary ends -->
