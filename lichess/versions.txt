@@ -9,3 +9,4 @@
 2026-12-23T17:57:45Z    0.4.0           release v0.4.0, network kira-15, deeper search
 2026-12-24T01:23:35Z    0.4.0-30bed6e   build between releases, commit 30bed6e, network kira-17, plays Chess960
 2026-12-24T03:46:52Z    0.5.1           release v0.5.1, network kira-17, plays Chess960
+2026-12-25T20:06:20Z    0.6.0           release v0.6.0, network kira-19, six new search rules, normal chess only
