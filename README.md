@@ -22,13 +22,13 @@ The games are against other bots and against people, rated and casual, at blitz 
 | 0.4.0 | 27 | 27 | 12 | 5 | 10 | 54% |
 | 0.4.0-30bed6e | 11 | 11 | 7 | 1 | 3 | 68% |
 | 0.5.1 | 126 | 122 | 54 | 17 | 55 | 50% |
-| 0.6.0 | 510 | 481 | 229 | 117 | 164 | 56% |
+| 0.6.0 | 627 | 595 | 271 | 145 | 211 | 55% |
 
 Latest Lichess rating, after the last rated game of each kind:
 
-- blitz: 2360, on 2026.12.31 09:12:18 UTC, playing 0.6.0
-- bullet: 2417, on 2026.12.31 07:38:02 UTC, playing 0.6.0
-- rapid: 2468, on 2026.12.31 05:20:20 UTC, playing 0.6.0
+- blitz: 2338, on 2027.01.01 09:14:03 UTC, playing 0.6.0
+- bullet: 2407, on 2027.01.01 08:27:20 UTC, playing 0.6.0
+- rapid: 2498, on 2027.01.01 09:10:12 UTC, playing 0.6.0
 
 New ratings are provisional on Lichess for their first games, and move by large steps until they settle.
 <!-- summary ends -->
